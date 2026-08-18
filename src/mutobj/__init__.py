@@ -49,7 +49,7 @@ from .core._typing_utils import (
     annotation_resolve,
 )
 
-__version__ = "0.9.999"
+__version__ = "0.9.0.dev0"
 __all__ = [
     "FieldInfo",
     "field",
